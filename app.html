@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Agri78 Mobile</title>
+  <style>
+    :root { --leaf:#2d5a27; --sage:#87a96b; --soil:#8b5a2b; --wheat:#d4a373; --cream:#fdfbf7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:system-ui,sans-serif; background:#e9efe6; color:#22301f; }
+    .phone { max-width:420px; margin:auto; min-height:100vh; background:var(--cream); box-shadow:0 0 24px rgba(0,0,0,.15); }
+    .top { background:linear-gradient(135deg,var(--leaf),var(--sage)); color:#fff; padding:28px 20px 22px; }
+    .top h1 { margin:0; font-size:1.6rem; }
+    .top p { margin:6px 0 0; opacity:.9; }
+    .content { padding:18px 16px 90px; }
+    .stats { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .stat { background:#fff; border-radius:16px; padding:16px; box-shadow:0 4px 12px rgba(45,90,39,.08); }
+    .stat b { display:block; font-size:1.35rem; color:var(--leaf); }
+    .actions { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:20px; }
+    .action { border:0; border-radius:16px; padding:18px; font-weight:700; color:#fff; background:var(--sage); cursor:pointer; }
+    .action:nth-child(2) { background:var(--wheat); color:#3a2512; }
+    .action:nth-child(3) { background:var(--soil); }
+    .action:nth-child(4) { background:var(--leaf); }
+    .tabbar { position:fixed; bottom:0; left:50%; transform:translateX(-50%); width:100%; max-width:420px; display:flex; background:#fff; border-top:1px solid #e0dccc; padding:10px 6px calc(10px + env(safe-area-inset-bottom)); }
+    .tab { flex:1; text-align:center; font-size:.75rem; color:#5c6b58; text-decoration:none; }
+    .tab.active { color:var(--leaf); font-weight:700; }
+    .tab span { display:block; font-size:1.2rem; margin-bottom:4px; }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <header class="top">
+      <h1>Namaste, Farmer 👋</h1>
+      <p>Your farm at a glance</p>
+    </header>
+    <main class="content">
+      <section class="stats">
+        <div class="stat"><span>Active crops</span><b>12</b></div>
+        <div class="stat"><span>Market orders</span><b>4</b></div>
+        <div class="stat"><span>Soil moisture</span><b>68%</b></div>
+        <div class="stat"><span>Weather</span><b>31°C</b></div>
+      </section>
+      <section class="actions">
+        <button class="action">Weather</button>
+        <button class="action">Scan Crop</button>
+        <button class="action">Sell Produce</button>
+        <button class="action">Expert Help</button>
+      </section>
+    </main>
+    <nav class="tabbar">
+      <a class="tab active" href="#"><span>🏠</span>Home</a>
+      <a class="tab" href="#"><span>🌾</span>Crops</a>
+      <a class="tab" href="#"><span>🛒</span>Market</a>
+      <a class="tab" href="#"><span>👤</span>Profile</a>
+    </nav>
+  </div>
+</body>
+</html>

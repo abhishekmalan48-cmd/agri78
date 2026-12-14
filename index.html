@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agri78 — Smart Farming Platform</title>
+  <style>
+    :root {
+      --leaf: #2d5a27;
+      --sage: #87a96b;
+      --soil: #8b5a2b;
+      --wheat: #d4a373;
+      --cream: #fdfbf7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: var(--cream);
+      color: #22301f;
+    }
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(160deg, var(--leaf), #3f7435 60%, var(--sage));
+      color: white;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .hero h1 { font-size: clamp(2.2rem, 7vw, 4.2rem); margin: 0 0 12px; }
+    .hero p { font-size: 1.15rem; opacity: .9; margin: 0 0 24px; }
+    .cta {
+      background: var(--wheat);
+      color: #3a2512;
+      border: 0;
+      padding: 14px 28px;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    main { max-width: 900px; margin: auto; padding: 28px 18px 70px; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card {
+      background: white;
+      border: 1px solid #e5e0d6;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 8px 24px rgba(45, 90, 39, .07);
+    }
+    .icon { font-size: 2rem; }
+    h2 { color: var(--leaf); }
+    .cta-bar { text-align: center; margin-top: 42px; }
+    a.plain { color: var(--leaf); }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div>
+      <h1>Grow smarter with Agri78</h1>
+      <p>A mobile-first agricultural platform for farmers, buyers, and agri-experts.</p>
+      <a class="cta" href="#features">Explore the platform</a>
+    </div>
+  </section>
+  <main id="features">
+    <h2>Built for modern farming</h2>
+    <div class="grid">
+      <article class="card"><div class="icon">🌾</div><h3>Crop Marketplace</h3><p>List produce, connect with buyers, and track orders.</p></article>
+      <article class="card"><div class="icon">🌦️</div><h3>Weather & Alerts</h3><p>Plan sowing, irrigation, and harvest with local forecasts.</p></article>
+      <article class="card"><div class="icon">🌱</div><h3>Crop Guidance</h3><p>Seasonal advice and best practices from agricultural experts.</p></article>
+      <article class="card"><div class="icon">📊</div><h3>Farm Dashboard</h3><p>Monitor yield, inventory, and activity in one simple view.</p></article>
+    </div>
+    <div class="cta-bar"><a class="cta" href="app.html">Open the mobile app</a></div>
+  </main>
+</body>
+</html>
